@@ -1,0 +1,16 @@
+{
+  "short_name": "CRM System",
+  "name": "CRM System",
+  "description": "Data and process management system",
+  "start_url": "/",
+  "display": "fullscreen",
+  "theme_color": "#000",
+  "background_color": "#FFFFFF",
+  "icons": [
+    {
+      "src": "/favicon.png",
+      "sizes": "32x32 180x180 192x192",
+      "type": "image/png"
+    }
+  ]
+}

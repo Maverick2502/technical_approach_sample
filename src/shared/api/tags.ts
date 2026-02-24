@@ -1,0 +1,5 @@
+export const SESSION_TAG = "SESSION_TAG";
+export const STAFF_TAG = "STAFF_TAG";
+
+export const PLATFORM_CLIENTS_TAG = "PLATFORM_CLIENTS_TAG";
+export const PLATFORM_STAFF_TAG = "PLATFORM_STAFF_TAG";
